@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>யா/புனித தெரசாள் மகளிர் கல்லூரி, அச்சுவேலி | J/St. Theresa's Girls' College, Atchuvely</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              50: '#fdf2f4',
+              100: '#fbe6ea',
+              200: '#f5c2cd',
+              600: '#881337',
+              700: '#70102d',
+              800: '#580c23',
+              900: '#45091b',
+            },
+            amber: {
+              100: '#fef3c7',
+              200: '#fde68a',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          },
+          fontFamily: {
+            tamil: ['"Noto Sans Tamil"', 'sans-serif'],
+            en: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-tamil antialiased">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 bg-maroon-900 text-white shadow-lg border-b-4 border-amber-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="#home" class="flex items-center space-x-3">
+          <div class="w-12 h-12 rounded-full bg-amber-400 text-maroon-900 font-extrabold flex items-center justify-center text-lg shadow">
+            STGC
+          </div>
+          <div>
+            <div class="font-bold text-base sm:text-lg leading-tight">யா/புனித தெரசாள் மகளிர் கல்லூரி</div>
+            <div class="text-xs sm:text-sm text-amber-200 font-en">St. Theresa's Girls' College, Atchuvely</div>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+          <a href="#about" class="hover:text-amber-300 transition">வரலாறு</a>
+          <a href="#administration" class="hover:text-amber-300 transition">நிர்வாகம்</a>
+          <a href="#sections" class="hover:text-amber-300 transition">பகுதிகள்</a>
+          <a href="#updates" class="hover:text-amber-300 transition">அறிவிப்புகள்</a>
+          <a href="#contact" class="bg-amber-500 hover:bg-amber-400 text-maroon-900 font-bold px-4 py-2 rounded-lg transition">தொடர்புக்கு</a>
+        </nav>
+
+        <button id="menuBtn" type="button" aria-label="Menu" class="md:hidden p-2 rounded-lg bg-maroon-800 hover:bg-maroon-700 text-amber-200">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-maroon-800 border-t border-maroon-700 px-4 py-3 space-y-2 text-sm">
+      <a href="#about" class="block py-2 hover:text-amber-300">வரலாறு</a>
+      <a href="#administration" class="block py-2 hover:text-amber-300">நிர்வாகம்</a>
+      <a href="#sections" class="block py-2 hover:text-amber-300">பகுதிகள்</a>
+      <a href="#updates" class="block py-2 hover:text-amber-300">அறிவிப்புகள்</a>
+      <a href="#contact" class="block py-2 text-amber-300 font-semibold">தொடர்புக்கு</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-gradient-to-br from-maroon-900 via-maroon-800 to-maroon-700 text-white py-20 px-4">
+    <div class="max-w-5xl mx-auto text-center">
+      <span class="inline-block bg-amber-500/20 border border-amber-400/50 text-amber-200 text-xs sm:text-sm px-4 py-1.5 rounded-full mb-5">
+        அறிவு • ஒழுக்கம் • சேவை
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
+        யா/புனித தெரசாள் மகளிர் கல்லூரி
+      </h1>
+      <p class="text-lg sm:text-2xl text-amber-200 font-en font-semibold mb-6">
+        J/St. Theresa's Girls' College, Atchuvely
+      </p>
+      <p class="max-w-3xl mx-auto text-maroon-100 text-sm sm:text-base leading-relaxed mb-8">
+        அச்சுவேலி மண்ணில் பெண் கல்வியின் ஒளியேற்றி, ஒழுக்கமும் அறிவும் திறனும் நிறைந்த தலைமுறையை உருவாக்கும் முன்னணிப் பாடசாலை.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#administration" class="bg-amber-500 hover:bg-amber-400 text-maroon-900 font-bold px-6 py-3 rounded-xl shadow transition">
+          நிர்வாகக் கட்டமைப்பு
+        </a>
+        <a href="#sections" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3 rounded-xl transition">
+          கல்விப் பகுதிகள்
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 px-4 max-w-6xl mx-auto">
+    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-10">
+      <div class="flex items-center space-x-3 mb-4">
+        <span class="w-2 h-8 bg-maroon-800 rounded-full"></span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-maroon-900">எமது கல்லூரிப் பெருமை</h2>
+      </div>
+      <p class="text-slate-600 leading-relaxed mb-6">
+        யா/புனித தெரசாள் மகளிர் கல்லூரி, அச்சுவேலி — ஆரம்பப் பிரிவு (ஆண்டு 1–5) முதல் இடைநிலை மற்றும் கனிஷ்ட இடைநிலை (ஆண்டு 8–11) மற்றும் க.பொ.த (உயர்தரம்) வரை மாணவிகளின் முழுமையான வளர்ச்சியை இலக்காகக் கொண்டு செயல்பட்டு வருகிறது.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+        <div class="bg-maroon-50 border border-maroon-100 rounded-xl p-5">
+          <div class="text-2xl font-extrabold text-maroon-900">1 – 13</div>
+          <div class="text-sm text-slate-600 mt-1">கல்வி நிலைகள்</div>
+        </div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-5">
+          <div class="text-2xl font-extrabold text-maroon-900">அச்சுவேலி</div>
+          <div class="text-sm text-slate-600 mt-1">யாழ்ப்பாண மாவட்டம்</div>
+        </div>
+        <div class="bg-maroon-50 border border-maroon-100 rounded-xl p-5">
+          <div class="text-2xl font-extrabold text-maroon-900">பெண் கல்வி</div>
+          <div class="text-sm text-slate-600 mt-1">தரம் &amp; ஒழுக்கம்</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Administration Section -->
+  <section id="administration" class="py-16 px-4 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600 bg-amber-100 px-3 py-1 rounded-full">
+          நிர்வாகக் குழு
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-maroon-900 mt-3">கல்லூரி நிருவாகம்</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">கல்லூரியின் கல்வி மற்றும் நிர்வாகப் பணிகளை வழிநடத்தும் பொறுப்பாளர்கள்</p>
+      </div>
+
+      <!-- Deputy Principal Card -->
+      <div class="max-w-xl mx-auto mb-12">
+        <div class="bg-maroon-50 border-2 border-maroon-200 rounded-2xl p-6 text-center shadow-sm">
+          <span class="inline-block bg-maroon-900 text-amber-200 text-xs font-bold px-3.5 py-1 rounded-full mb-3">
+            பிரதி அதிபர் • Deputy Principal
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">
+            தயாலினி சிவபாலலிங்கம்
+          </h3>
+          <p class="text-sm text-slate-600 mt-1">
+            பிரதி அதிபர் (நிர்வாகம் / கல்வி) — யா/புனித தெரசாள் மகளிர் கல்லூரி
+          </p>
+        </div>
+      </div>
+
+      <!-- Sectional Heads -->
+      <div class="mb-6">
+        <h3 class="text-xl sm:text-2xl font-bold text-maroon-900 text-center mb-6">
+          பகுதித் தலைவர்கள் (Sectional Heads)
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-slate-50 border border-slate-200 hover:border-maroon-300 rounded-2xl p-5 shadow-sm transition">
+            <span class="inline-block bg-amber-100 text-maroon-900 text-xs font-bold px-3 py-1 rounded-full mb-3">
+              ஆண்டு 1 – 5
+            </span>
+            <h4 class="text-lg font-extrabold text-slate-900">சசிலேகா ஜெயராசா</h4>
+            <p class="text-xs text-slate-600 mt-1">பகுதித் தலைவர் — ஆரம்பப் பிரிவு (Grades 1–5)</p>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 hover:border-maroon-300 rounded-2xl p-5 shadow-sm transition">
+            <span class="inline-block bg-amber-100 text-maroon-900 text-xs font-bold px-3 py-1 rounded-full mb-3">
+              ஆண்டு 8 – 9
+            </span>
+            <h4 class="text-lg font-extrabold text-slate-900">வாசுகி கணேசலிங்கம்</h4>
+            <p class="text-xs text-slate-600 mt-1">பகுதித் தலைவர் — இடைநிலை (Grades 8–9)</p>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 hover:border-maroon-300 rounded-2xl p-5 shadow-sm transition">
+            <span class="inline-block bg-amber-100 text-maroon-900 text-xs font-bold px-3 py-1 rounded-full mb-3">
+              ஆண்டு 10 – 11
+            </span>
+            <h4 class="text-lg font-extrabold text-slate-900">ராஜசேகர் மாணிக்கவாசகம்</h4>
+            <p class="text-xs text-slate-600 mt-1">பகுதித் தலைவர் — சாதாரண தரம் (Grades 10–11)</p>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 hover:border-maroon-300 rounded-2xl p-5 shadow-sm transition">
+            <span class="inline-block bg-amber-100 text-maroon-900 text-xs font-bold px-3 py-1 rounded-full mb-3">
+              உயர்தரம் (A/L)
+            </span>
+            <h4 class="text-lg font-extrabold text-slate-900">புவனேஸ்வரி ராஜசேகர்</h4>
+            <p class="text-xs text-slate-600 mt-1">பகுதித் தலைவர் — க.பொ.த உயர்தரம் (A/L)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sections Overview -->
+  <section id="sections" class="py-16 px-4 max-w-6xl mx-auto">
+    <h2 class="text-2xl sm:text-3xl font-bold text-maroon-900 mb-8 text-center">கல்விப் பிரிவுகள்</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-maroon-900 mb-2">ஆரம்பப் பிரிவு (ஆண்டு 1–5)</h3>
+        <p class="text-sm text-slate-600">அடிப்படை எழுத்தறிவு, கணிதத் திறன், நற்பண்புகள் மற்றும் ஆக்கத்திறன் வளர்ப்பு.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-maroon-900 mb-2">இடைநிலை &amp; சாதாரண தரம் (ஆண்டு 8–11)</h3>
+        <p class="text-sm text-slate-600">பாடரீதியான கற்றல், தொழில்நுட்ப அறிவு மற்றும் க.பொ.த (சா/த) பரீட்சைக்கான வழிகாட்டல்.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-maroon-900 mb-2">உயர்தரப் பிரிவு (A/L)</h3>
+        <p class="text-sm text-slate-600">பல்கலைக்கழக நுழைவு மற்றும் உயர்கல்விக்கான சிறப்புத் துறைப் பயிற்சிகள்.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-maroon-900 mb-2">பாட இணைச் செயற்பாடுகள்</h3>
+        <p class="text-sm text-slate-600">இலக்கியம், விளையாட்டு, கலை மற்றும் தலைமைத்துவப் பண்புகளை ஊக்குவிக்கும் நிகழ்வுகள்.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Updates -->
+  <section id="updates" class="py-14 px-4 bg-maroon-50 border-t border-maroon-100">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold text-maroon-900 mb-6">புதிய அறிவிப்புகள்</h2>
+      <div class="bg-white rounded-xl p-5 border border-maroon-100 shadow-sm">
+        <span class="text-xs font-semibold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full">நிர்வாகப் புதுப்பிப்பு</span>
+        <p class="text-slate-700 mt-2 text-sm sm:text-base">
+          கல்லூரி நிருவாகப் பொறுப்பாளர்கள் மற்றும் பகுதித் தலைவர்களின் விவரங்கள் புதுப்பிக்கப்பட்டுள்ளன.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="bg-maroon-900 text-white py-10 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="font-bold text-lg">யா/புனித தெரசாள் மகளிர் கல்லூரி</div>
+        <div class="text-sm text-amber-200 font-en">St. Theresa's Girls' College, Atchuvely, Jaffna</div>
+      </div>
+      <div class="text-xs sm:text-sm text-maroon-100">
+        © யா/புனித தெரசாள் மகளிர் கல்லூரி, அச்சுவேலி. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
